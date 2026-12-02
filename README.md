@@ -5,7 +5,7 @@ whether a quantum computing stock falls at least x% over the next 30 trading day
 ## About the project
 
 This project tests whether we can predict sharp declines in quantum computing
-stocks. For each company, we predict whether its stock will fall at least 20%
+stocks. For each company, we predict whether its stock will fall at least x%
 over the next 30 trading days.
 
 Predictions draw on four kinds of information. These are market behavior,
@@ -42,6 +42,7 @@ python run.py
 | `src/classical.py` | Logistic regression, SVM, gradient boosting |
 | `src/quantum.py` | Quantum support vector classifier (VQC to follow) |
 | `run.py` | Runs the pipeline end to end |
+notebooks hold some notebooks the team have been working on/learning from
 
 The finance team's spreadsheet goes in `data/business/business_data.xlsx`.
 
