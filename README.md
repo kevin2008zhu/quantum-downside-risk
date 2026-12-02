@@ -40,7 +40,7 @@ python run.py
 | `src/prepare.py` | Builds the decline labels and model features |
 | `src/evaluate.py` | Walk-forward splits, metrics, quick charts |
 | `src/classical.py` | Logistic regression, SVM, gradient boosting |
-| `src/quantum.py` | Quantum support vector classifier (VQC to follow) |
+| `src/quantum.py` | Quantum support vector classifier (VQC to follow maybe) |
 | `run.py` | Runs the pipeline end to end |
 notebooks hold some notebooks the team have been working on/learning from
 
