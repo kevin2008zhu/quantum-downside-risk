@@ -1,7 +1,7 @@
 # Predicting Downside Risk in Quantum Computing Stocks
 
 VQI Finance project comparing classical and quantum classifiers for predicting
-whether a quantum computing stock falls at least 20% over the next 30 trading days.
+whether a quantum computing stock falls at least x% over the next 30 trading days.
 ## About the project
 
 This project tests whether we can predict sharp declines in quantum computing
