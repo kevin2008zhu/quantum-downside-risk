@@ -13,3 +13,6 @@ venv/
 .env
 .DS_Store
 ~$*.xlsx
+
+# Course datasets (downloaded by notebooks)
+notebooks/*.csv
